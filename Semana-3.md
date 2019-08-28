@@ -19,3 +19,10 @@ Permite capturar objetos, incluye estructuras de datos, metodos, atributos, etc.
 
 ![alt text](https://github.com/AdrChacon/Bitacora-CE1103-IIS2019/blob/master/Clase.png "Representación de una clase")
 ![alt text](https://github.com/AdrChacon/Bitacora-CE1103-IIS2019/blob/master/Relations.png "Relaciones en diagramas de clases")
+![alt text](https://github.com/AdrChacon/Bitacora-CE1103-IIS2019/blob/master/Generalization.png "Relaciones de generalización en diagramas de clases")
+
+Herramientas para crear diagramas de clases: 
+* LucidChart
+* IBM Rational Software Arquitect
+* Plugins de Eclipse
+* Dia
