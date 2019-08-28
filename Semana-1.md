@@ -19,6 +19,7 @@ Paradigmas: Lenguajes que lo utilizan
 * Orientado a objetos (Objetos): Java, C++. C#, SmallTalk 
 
 Programación orientada a objetos
-Permite analizar, diseñar y construir programas a partir de objetos. 
+Permite analizar, diseñar y construir programas a partir de objetos.  
+
 Conceptos: 
 * Abstracción: Es una representación no exacta de la realidad. Se busca evitar complejidad y enfocar lo importante.
