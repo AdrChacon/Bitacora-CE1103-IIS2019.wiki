@@ -13,3 +13,15 @@
 
 # 23/08
 
+### Estructuras de dato lineales 
+ADT -> Abstract Data Type 
+
+#### Arrays
+* No se pueden ampliar facilmente
+* Cómo declarar un array: 
+```java 
+int[] a;
+int a[];
+int[] a = new int[10];
+int[] b = {5,4,2,1};
+```
