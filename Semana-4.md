@@ -16,7 +16,7 @@ Etapas del diseño orientado a objetos:
 Patrón: Regularidad discernible creada por el ser humano  
 En OOP: Solución general reutilizable
 
-1994 - Catalogo de Patrones de Diseño 
+1994 - Catálogo de Patrones de Diseño por:
 * Erich Gamma 
 * Richard Helm 
 * Ralph Johnson 
