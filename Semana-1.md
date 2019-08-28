@@ -20,7 +20,7 @@ Paradigmas: Lenguajes que lo utilizan
 * Lógico (Reglas): Prolog 
 * Orientado a objetos (Objetos): Java, C++. C#, SmallTalk 
 
-Programación orientada a objetos
+## Programación orientada a objetos 
 Permite analizar, diseñar y construir programas a partir de objetos.  
 
 Conceptos: 
