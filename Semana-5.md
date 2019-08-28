@@ -13,7 +13,7 @@
 
 # 23/08
 
-### Estructuras de dato lineales 
+## Estructuras de dato lineales 
 ADT -> Abstract Data Type 
 
 #### Arrays
