@@ -1,5 +1,5 @@
 # 14/08 
-Diseño Orientado a Objetos  
+## Diseño Orientado a Objetos  
 Siempre existe más de una forma de solucionar un problema 
 
 Etapas del diseño orientado a objetos:
