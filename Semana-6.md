@@ -18,4 +18,12 @@ Estructura de datos lineal donde cada elemento (nodo) es un objeto separado que 
 Es una estructura de datos dinámica, la cantidad de nodos no es fija, pueden agregarse y eliminarse independientemente de la posición. 
 
 Un nodo contiene los datos que está almacenando y una referencia hacia otro nodo, de esta forma los nodos están enlazados. 
-(Imagenes de representación de una lista, inserción, eliminación) 
+(Imagenes representando una lista, inserción, eliminación) 
+
+# 30/08 
+> Quiz 3 
+
+(Métodos)  
+(Ejercicios de listas)  
+Double ended lists  
+Listas doblemente enlazadas
