@@ -1,0 +1,36 @@
+# 11/09  
+> Revisión de quiz #4  
+
+### Pilas  
+Es una estructura que permite acceder a un solo item en dicha estructura, especificamente el último item que fue ingresado  
+
+LIFO (Last In First Out)  
+
+Se utilizan en:
+* Procesadores 
+* Compiladores 
+
+Operaciones: 
+* Pop (Sacar el último elemento en la pila y verlo) 
+* Push (Agregar un nuevo elemento a la pila)
+* Peek (Ver un elemento en la pila)
+Ejemplo:  
+>49, 27, 14, 3, 92, 64  
+> 1. Push(15)  
+> 2. Push(7)  
+> 3. Peek(92)  
+> 4. Pop(7)  
+> 5. Pop(92)  
+> 6. Peek()  
+
+> 1. 49,27,14,3,92,64,15   
+> 2. 49,27,14,3,92,,64,15,7 
+> 3. Error 
+> 4. Error 
+> 5. Error
+> 6. Muestra el 15  
+
+
+### Colas  
+
+FIFO (First In First Out)
