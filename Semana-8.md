@@ -30,7 +30,21 @@ Ejemplo:
 > 5. Error
 > 6. Muestra el 15  
 
+```java
+class Stack{
+  private LinkedList stackList;
 
+  public void push(Object newElement){
+       this.stackList.insertFirst(newElement);
+  }
+  public Object pop(){
+      return this.stackList.deleteFirst();
+  }
+  public Object peek(){
+      return this.stackList.getHead();
+  }
+}
+```
 ### Colas  
 
 FIFO (First In First Out)
