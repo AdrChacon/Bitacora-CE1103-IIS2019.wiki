@@ -71,4 +71,7 @@ class Queue{
       return this.queueList.getHead();
   }
 }
-```
+```  
+
+#### Colas de Prioridad  
+Una estructura de datos más especializada que una pila o una cola. A diferencia de las colas, los elementos se ordenan según una llave, elementos que tengan prioridad siempre estarán al frente de la cola
