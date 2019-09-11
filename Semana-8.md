@@ -46,5 +46,29 @@ class Stack{
 }
 ```
 ### Colas  
+Similar a las pilas pero trabaja con FIFO
+FIFO (First In First Out)  
 
-FIFO (First In First Out)
+Se utilizan en:  
+* Sistemas operativos  
+
+Operaciones:  
+* Enqueue: Agregar un nuevo elemento al final de la cola  
+* Dequeue: Remover el primer elemento de una cola  
+* Peek: Ver el primer elemento en la cola  
+
+```java
+class Queue{
+  private LinkedList queueList;
+  
+  public void enqueue(Object newElement){
+      this.queueList.insertLast(newElement);
+  }
+  public Object dequeue(){
+      return this.queueList.deleteFirst();
+  }
+  public Object peek(){
+      return this.queueList.getHead();
+  }
+}
+```
