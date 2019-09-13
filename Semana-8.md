@@ -102,5 +102,13 @@ Operaciones elementales:
 
 ### Algoritmos de Ordenamiento  
 
-¿Para que ordenar elementos en una estructura de datos? Para realizar busquedas sobre dicha estructura de forma más simple  
+¿Para que ordenar elementos en una estructura de datos? Para realizar busquedas sobre dicha estructura de forma más simple
+
+> Actividad de selection sort  
+
+#### Selection sort  
+> (n-1)+(n-2)...+1  
+n(n-1)/2  
+n^2-n/2  
+Big O = O(n^2)
 
