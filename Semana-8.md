@@ -74,4 +74,28 @@ class Queue{
 ```  
 
 #### Colas de Prioridad  
-Una estructura de datos más especializada que una pila o una cola. A diferencia de las colas, los elementos se ordenan según una llave, elementos que tengan prioridad siempre estarán al frente de la cola
+Una estructura de datos más especializada que una pila o una cola. A diferencia de las colas, los elementos se ordenan según una llave, elementos que tengan prioridad siempre estarán al frente de la cola  
+
+# 13/09  
+Algoritmo: Conjunto de instrucciones precisas y finitas que al ejecutarse permiten solucionar un problema, no deben tener ambiguedad y deben ser efectivas.  
+Factores que afectan el rendimiento de un algoritmo:  
+* Tamaño del input  
+* Capacidades de la maquina  
+
+Cuando se quiere analizar algoritmos, se puede tomar 2 elementos:  
+* Tiempo  
+* Espacio  
+
+Las 3 formas más estandares de analizar algoritmos:  
+* Empírico: se comparan algoritmos, deben compararse en las mismas condiciones, más sencillo pero no da mucha información  
+* Simulacional: se definen casos de pruebas y a partir de los resultados se analizan los algoritmos, más exacto pero es imposible definir TODOS los casos de prueba de un algoritmo  
+* Analítico: ?   
+
+(Contar cuantas ejecuciones elementales esta realizando un algoritmo?)  
+Operaciones elementales: 
+* A  
+* B  
+* C  
+* D  
+* E  
+* F  
