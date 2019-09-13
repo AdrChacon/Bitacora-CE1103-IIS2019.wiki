@@ -99,3 +99,8 @@ Operaciones elementales:
 * D  
 * E  
 * F  
+
+### Algoritmos de Ordenamiento  
+
+¿Para que ordenar elementos en una estructura de datos? Para realizar busquedas sobre dicha estructura de forma más simple  
+
