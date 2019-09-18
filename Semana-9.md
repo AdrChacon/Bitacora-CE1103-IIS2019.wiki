@@ -8,4 +8,4 @@ Tiene el mismo grado de complejidad que Selection Sort
 > Actividad Insertion Sort  
 Complejidad del mismo grado que Selection Sort y Bubble Sort  
 
-_Preview: ShellSort, QuickSort, MergeSort, RadixSort_
+_20/09 Preview: ShellSort, QuickSort, MergeSort, RadixSort_
