@@ -27,3 +27,18 @@ Complejidad: O(N)
 `
 middle = low + ((number - array[low]) * (high - low)) / (array[high] - array[low])
 `
+
+### Hash Search  
+Es una estructura que tiene una función a traves de la cual puede "mapear" un conjunto de datos, en un conjunto más pequeño.  
+Convierte llaves en índices   
+
+Successive substraction method   
+Arithmetic method
+Mid Square method  
+Truncation method  
+Folding method  
+
+Problemas:  
+Colisiones  
+
+> Preview: Arboles
