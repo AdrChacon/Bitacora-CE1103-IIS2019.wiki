@@ -42,8 +42,8 @@ Dependiendo del orden en el que se hagan las inserciones en un árbol binario, e
 Son arboles que se pueden implementar utilizando arreglos y utilizando estructuras de memoria dinamica como listas enlazadas. La manera más comun de implementarlo es con memoria dinamica  
 
 Operaciones: 
-Contiene: Retorna verdadero si el arbol contiene un nodo con elemento que se busca y falso si no; si el arbol está vacío, simplemente se retorna falso o se llama a la misma función de forma recursiva
+Contains: Retorna verdadero si el arbol contiene un nodo con elemento que se busca y falso si no; si el arbol está vacío, simplemente se retorna falso o se llama a la misma función de forma recursiva
 
-|-|-|-|-|-|
-|||54|||
-|||54|||
+findMin/findMax: retorna el menor nodo a la izquierda (findMin) o el mayor nodo a la derecha (findMax) del árbol  
+
+Insert: Para insertar un elemento, hay que reccorrer el arbol como en la operacion contiene, si el elemento ya existe, no se hace nada, de lo contrario se inserta el elemento en el ultimo espacio disponible de la ruta que se esta recorriendo
