@@ -6,7 +6,13 @@ Eliminar: Es la operación más compleja. Cuando se elimina un nodo, hay que con
 3. Eliminar un nodo con dos hijos: El nodo eliminado se debe reemplazar con el nodo más pequeño que esté en el subarbol derecho o con el más grande que esté en el subarbol izquierdo
 
 ||||Binary Search Tree||||
-|-|-|-|:-:|-|-|-|
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 ||||50||||
 ||20||||80||
 |10||30||70||90|
+
+
+## Arból AVL  
+Es un árbol binario de búsqueda con una condición de balanceo que permite mantener un mismo nivel en ambos lados del árbol  
+![alt-text](https://upload.wikimedia.org/wikipedia/commons/f/fd/AVL_Tree_Example.gif "Árbol AVL (Fuente: https://en.wikipedia.org/wiki/AVL_tree)")  
+Para calcular el factor de balanceo del árbol AVL se debe tomar la altura del arbol derecho menos altura del arbol izquierdo
