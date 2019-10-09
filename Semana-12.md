@@ -15,4 +15,12 @@ Eliminar: Es la operación más compleja. Cuando se elimina un nodo, hay que con
 ## Arból AVL  
 Es un árbol binario de búsqueda con una condición de balanceo que permite mantener un mismo nivel en ambos lados del árbol  
 ![alt-text](https://upload.wikimedia.org/wikipedia/commons/f/fd/AVL_Tree_Example.gif "Árbol AVL (Fuente: https://en.wikipedia.org/wiki/AVL_tree)")  
-Para calcular el factor de balanceo del árbol AVL se debe tomar la altura del arbol derecho menos altura del arbol izquierdo
+Para calcular el factor de balanceo del árbol AVL se debe tomar la altura del arbol derecho menos altura del arbol izquierdo  
+##### Operaciones:  
+1. Insertar: Insertar un nodo puede resultar en una violación de la condición AVL, si esto pasa, se debe ejecutar una rotación. Después de una inserción, **solo** los nodos que estan en la ruta del punto de inserción hasta la raíz pueden tener su factor de balanceo alterado. 
+El nuevo nodo es agregado al igual que un árbol binario de búsqueda, todos y solo los nodos visitados en la ruta de la inserción deben recalcular su factor de balanceo.  
+Casos:  
+a.  
+b.  
+c.  
+d.  
