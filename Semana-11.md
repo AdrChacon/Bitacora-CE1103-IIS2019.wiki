@@ -41,7 +41,7 @@ Dependiendo del orden en el que se hagan las inserciones en un árbol binario, e
 ### Arboles binarios de búsqueda  
 Son arboles que se pueden implementar utilizando arreglos y utilizando estructuras de memoria dinamica como listas enlazadas. La manera más comun de implementarlo es con memoria dinamica  
 
-Operaciones: 
+##### Operaciones:  
 Contains: Retorna verdadero si el arbol contiene un nodo con elemento que se busca y falso si no; si el arbol está vacío, simplemente se retorna falso o se llama a la misma función de forma recursiva
 
 findMin/findMax: retorna el menor nodo a la izquierda (findMin) o el mayor nodo a la derecha (findMax) del árbol  
