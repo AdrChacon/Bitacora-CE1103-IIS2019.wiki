@@ -65,5 +65,6 @@ Insertion: Cuando se inserta un nuevo elemento, se hace un splay; el nuevo nodo 
 Find:  El último nodo visitado pasa a ser la raíz  
 FindMin & FindMax: Cuando se encuentra lo que se busca, ese mínimo/máximo pasa a ser la raíz  
 DeleteMin & DeleteMax  
-Remove: Acceder al nodo que se quiere eliminar -> se lleva a la raíz -> se elimina la raíz (quedan 2 árboles (el árbol L y el árbol R)) -> encontrar el elemento más grande en L usando DeleteMax -> dejando a la raíz de L sin hijo izquierdo -> hacer R el hijo izquierdo de la raíz de L
+Remove: Acceder al nodo que se quiere eliminar -> se lleva a la raíz -> se elimina la raíz (quedan 2 árboles (el árbol L y el árbol R)) -> encontrar el elemento más grande en L usando DeleteMax -> dejando a la raíz de L sin hijo izquierdo -> hacer R el hijo izquierdo de la raíz de L  
+
 
