@@ -24,3 +24,18 @@ a.
 b.  
 c.  
 d.  
+
+# 11/10 
+### Inserción:  
+Casos:  
+1. Insertar un nodo en el hijo izquierdo del hijo izquierdo de A 
+2. Insertar en el hijo derecho del hijo izquierdo de A 
+3. Insertar en el hijo izquierdo del hijo derecho de A 
+4. Insertar en el hijo derecho del hijo derecho de A 
+
+Rotaciones: 
+* Left-Left 
+* Right-Right 
+* Left-Right 
+* Right-Left
+
