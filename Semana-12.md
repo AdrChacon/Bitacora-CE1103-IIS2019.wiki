@@ -37,5 +37,33 @@ Rotaciones:
 * Left-Left 
 * Right-Right 
 * Left-Right 
+```java
+n1.right = n2.left;  
+n2.left = n1;  
+n.left = n2.right;  
+n2.right = n;  
+n = n2;
+```
 * Right-Left
+
+## Árbol Splay 
+Un árbol splay es una implementación más eficiente de un arbol binario de busqueda. Es un árbol especial que se enfoca en reducir el tiempo de acceso. 
+
+Cuando se visita un nodo, el árbol splay se reorganiza de manera que ese nodo pase a ser la raíz, de esta forma los elementos que se utilizar con más frecuencia se encuentran en la raíz del árbol; en este tipo de árbol no existe altura ni condición de balanceo.  
+
+Rotaciones:  
+* Zig  
+Siendo X un nodo que no sea la raíz de la ruta accesada que se quiere rotar y si ese X es hijo de la raíz, simplemente se mueve X hacia la raíz (AVL rotación simple)
+* Zag 
+* Zig-Zag  
+Involucra un nodo padre de X que es P y un nodo abuelo que es G; X debe ser un hijo derecho y P un hijo izquierdo (AVL rotación doble)
+* Zig-Zig  
+En estos casos, se tienen los nodos P & X 
+
+Operaciones:  
+Insertion: Cuando se inserta un nuevo elemento, se hace un splay; el nuevo nodo pasa a ser raíz (por medio de rotaciones)  
+Find:  El último nodo visitado pasa a ser la raíz  
+FindMin & FindMax: Cuando se encuentra lo que se busca, ese mínimo/máximo pasa a ser la raíz  
+DeleteMin & DeleteMax  
+Remove: Acceder al nodo que se quiere eliminar -> se lleva a la raíz -> se elimina la raíz (quedan 2 árboles (el árbol L y el árbol R)) -> encontrar el elemento más grande en L usando DeleteMax -> dejando a la raíz de L sin hijo izquierdo -> hacer R el hijo izquierdo de la raíz de L
 
