@@ -32,4 +32,7 @@ El árbol se implementa en arreglos
 ## Árboles N-arios 
 Un árbol en el que cada nodo puede tener una cantidad n de hijos. Más dificil de implementar. Tambien llamados arboles no-binarios, generales o k-arios.  
 
+## Árboles B  
+Se implementa utilizando la memoria de almacenamiento externo. Tiene más capacidad de almacenamiento, pero el acceso a los elementos es más lento. La estructura de datos debe ser optimizada para reducir la cantidad de operaciones en disco o hacer el acceso lo más rápido posible.  
+
 > Actividad #3
