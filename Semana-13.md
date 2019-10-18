@@ -59,4 +59,17 @@ Un árbol B crece hacia arriba
 
 Split: Separar nodos en mitades. La llave a la mitad sube a la página padre. Dicha ascención puede seguir hasta llegar a la raíz
 ![alt-text](https://condor.depaul.edu/ichu/csc383/notes/notes7/B-Trees_files/tree-search.gif "Buscar (Fuente: https://condor.depaul.edu/ichu/csc383/notes/notes7/btree.html)")
-![alt-text](https://condor.depaul.edu/ichu/csc383/notes/notes7/B-Trees_files/tree-insert2.gif "Insertar (Fuente: https://condor.depaul.edu/ichu/csc383/notes/notes7/btree.html)")
+![alt-text](https://condor.depaul.edu/ichu/csc383/notes/notes7/B-Trees_files/tree-insert2.gif "Insertar (Fuente: https://condor.depaul.edu/ichu/csc383/notes/notes7/btree.html)")  
+
+## Variaciones Árboles B  
+### Árbol B+  
+Es una variación del árbol B:
+* Los datos se almacenan unicamente en las hojas  
+
+### Árbol B*  
+Otra variación de los árboles B:  
+* Cada nodo excepto la raíz y las hojas tienen al menos (2m-1)/3 hijos  
+* La raíz tiene al menos 2 y a lo sumo 2*[(2m-2)/3]+1 hijos  
+* Cualquier nodo que no sea hoja con k hijos tiene k-1 llaves  
+
+Ésta variación usa espacio más eficiente pero la inserción es más lenta
