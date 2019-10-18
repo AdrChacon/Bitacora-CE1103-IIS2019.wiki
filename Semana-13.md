@@ -35,4 +35,28 @@ Un árbol en el que cada nodo puede tener una cantidad n de hijos. Más dificil 
 ## Árboles B  
 Se implementa utilizando la memoria de almacenamiento externo. Tiene más capacidad de almacenamiento, pero el acceso a los elementos es más lento. La estructura de datos debe ser optimizada para reducir la cantidad de operaciones en disco o hacer el acceso lo más rápido posible.  
 
-> Actividad #3
+> Actividad #3  
+
+# 18/10  
+
+## Continuación - Árboles B  
+Los árboles B son arboles de un orden m, con las siguientes propiedades:  
+* Todas las hojas estan al mismo nivel  
+* Todas las hojas internas. excepto la raíz, tienen como máximo m ramificaciones (no vacías) y como mínimo m/2 ramas  
+* La cantidad de llaves que hay a lo interno de cada página debe coincidir con la cantidad de ramificaciones - 1. Es decir, si hay 7 ramificaciones, deberían haber 6 llaves a lo interno de la página. Las llaves dividen las ramificaciones de una forma similar a los árboles binarios de búsqueda (Izquierda < Padre. Derecha > Padre)  
+* La raíz tiene un máximo de m ramificaciones pero puede tener menos que 2  
+
+Un árbol B siempre está perfectamente balanceado. A los nodos se les llama páginas. El propósito de los árboles B es reducir la profundidad para reducir el acceso al disco. 
+
+El órden del árbol debe coincidir con el tamaño de los bloques del disco (el órden depende del disco)  
+
+Un árbol B crece hacia arriba
+
+![alt-text](https://condor.depaul.edu/ichu/csc383/notes/notes7/B-Trees_files/tree1.png "Árbol B (Fuente: https://condor.depaul.edu/ichu/csc383/notes/notes7/btree.html)")  
+
+#### Operaciones:  
+* Insertar:  
+
+Split: Separar nodos en mitades. La llave a la mitad sube a la página padre. Dicha ascención puede seguir hasta llegar a la raíz
+![alt-text](https://condor.depaul.edu/ichu/csc383/notes/notes7/B-Trees_files/tree-search.gif "Buscar (Fuente: https://condor.depaul.edu/ichu/csc383/notes/notes7/btree.html)")
+![alt-text](https://condor.depaul.edu/ichu/csc383/notes/notes7/B-Trees_files/tree-insert2.gif "Insertar (Fuente: https://condor.depaul.edu/ichu/csc383/notes/notes7/btree.html)")
