@@ -1,6 +1,6 @@
-# 24/10  
+# 23/10  
 
-## Árboles de Expresión  
+### Árboles de Expresión  
 Una aplicación importante de los árboles binarios son los árboles de expresión. Una expresión es una secuencia de tokens (que siguen un conjunto de reglas). (Ej. Token == palabra clave en un lenguaje de programación)
 
 Un árbol de expresión es un árbol binario con las siguientes propiedades:  
@@ -10,4 +10,7 @@ Un árbol de expresión es un árbol binario con las siguientes propiedades:
 
 Usados normalmente en compiladores para representar las expresiones de los lenguajes de programación en memoria  
 
-Existen varias formas de recorrer un árbol: inorder, preorder, postorder
+Existen varias formas de recorrer un árbol: inorder, preorder, postorder  
+
+# 25/10  
+## 
