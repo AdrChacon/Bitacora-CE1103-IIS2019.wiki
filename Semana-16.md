@@ -29,3 +29,9 @@ Como obtener el árbol de expansión mínima:
 ![alt-text](https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/MST_kruskal_en.gif/450px-MST_kruskal_en.gif "Fuente: https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/MST_kruskal_en.gif/450px-MST_kruskal_en.gif")  
 
 > Actividad 4
+
+# 10/11  
+
+> Quiz 10  
+Pizza  
+Bitacora de Experiencias
